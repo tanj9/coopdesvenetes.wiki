@@ -1,6 +1,6 @@
-Site COOP
+# Site COOP (home page)
 
-MENU 
+MENU (navbar) 
 Accueil
 
 Le magasin 
@@ -14,12 +14,11 @@ Info/actus (à voir… pas sûr que ce soit nécessaire avec les réseaux sociau
 Contact
 
 
----------
+***
 
-PAGE D’ACCUEIL
+# PAGE D’ACCUEIL
 
-
-    1. Pour répondre à « C’est quoi? »
+1. Pour répondre à « C’est quoi? »
 
 Intro
 La Coop des Vénètes est un magasin coopératif, participatif et différent!
@@ -37,16 +36,17 @@ Nous nous engageons à proposer une offre différente, en marge de la grande dis
 
 Bouton « en savoir plus » > qui renvoie à la page « le concept du magasin »
 
+***
 
-    2. Pour répondre à « c’est pour qui? »
-
+2. Pour répondre à « c’est pour qui? »
 
 La Coop des Vénètes est ouverte à tous! 
 Et oui… tout le monde peut devenir coopérateur. Que vous soyez étudiant, en coloc, seul, en famille, retraité… vous pouvez nous rejoindre! Une seule condition: pouvoir participer bénévolement et à raison de 3 heures par mois au fonctionnement du magasin et être séduit par la principe et les valeurs de ce magasin atypique.
 
 Bouton « je participe à une réunion d’information » 
 
-    3. Pour réponde à « comment ça marche » ?
+***
+3. Pour réponde à « comment ça marche » ?
 
 Pour être coopérateur et faire ses courses à la Coop des Vénètes, c’est très simple:
     1. Vous adhérez à l’association : 5 EUR par an
@@ -59,18 +59,16 @@ Le magasin est également ouvert à tous les non coopérants pour leur faire dé
 
 Bouton « je deviens coopérateur » 
 
-    4. Pour réponde à « où »  et accessiblité
+***
+4. Pour réponde à « où »  et accessiblité
 
 Carte de localisation + horaires
 
 Bouton « Contact » 
 
-
-    5. Une fenêtre à part (en haut certainement) : « Déjà coopérateur? » 
+***
+5. Une fenêtre à part (en haut certainement) : « Déjà coopérateur? » 
 Bouton « Je réserve mon créneau » 
-
-
-
 
 ——————
 —— ajouter les infos complémentaires comme liens vers les réseaux sociaux, faire remonter les actus si on a un plugin relié au Facebook par exemple, faire défiler les producteurs (éventuellement) ou alors page à part «  nos producteurs » .
