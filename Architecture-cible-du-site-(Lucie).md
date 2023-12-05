@@ -72,3 +72,4 @@ Bouton « Je réserve mon créneau »
 ### Suggestions
 
 - Ajout d'informations sur les produits vendus par le magasin
+- Mettre des photos du magasin
