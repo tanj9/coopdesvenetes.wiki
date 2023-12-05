@@ -65,3 +65,8 @@ Bouton « Je réserve mon créneau »
 
 ——————
 —— ajouter les infos complémentaires comme liens vers les réseaux sociaux, faire remonter les actus si on a un plugin relié au Facebook par exemple, faire défiler les producteurs (éventuellement) ou alors page à part «  nos producteurs » .
+
+
+***
+
+Ajout d'informations sur les produits vendus par le magasin
