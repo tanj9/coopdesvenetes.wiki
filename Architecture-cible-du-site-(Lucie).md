@@ -1,6 +1,6 @@
 # Site COOP (home page)
 
-MENU (navbar) 
+MENU (navbar)  
 Accueil
 
 Le magasin 
