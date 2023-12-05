@@ -1,18 +1,11 @@
 # Site COOP (home page)
 
-MENU (navbar)  
-Accueil
-
-Le magasin 
-(Historique, description, etc.)
-
-Devenir Coopérateur
-(Détailler en quoi ça consiste + formulaire d’inscription ou lien avec helloasso)
-
-Info/actus (à voir… pas sûr que ce soit nécessaire avec les réseaux sociaux…)
-
-Contact
-
+MENU (navbar):  
+- Accueil
+- Le magasin (historique, description, etc.)
+- Devenir Coopérateur (détailler en quoi ça consiste + formulaire d’inscription ou lien avec helloasso)
+- Info/actus (à voir… pas sûr que ce soit nécessaire avec les réseaux sociaux…)
+- Contact
 
 ***
 
