@@ -1,1 +1,1 @@
-Welcome to the coop-des-venetes wiki!
+[Objectifs](https://github.com/Guirec/coop-des-venetes/wiki/Objectifs)
