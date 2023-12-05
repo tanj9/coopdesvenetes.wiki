@@ -1,5 +1,5 @@
 # sites kirby
 - [Mellem](https://mellem.ca) => les couleurs (nuances de vert) et blocs gigantesques
-- [Carton de Six](https://cartondesix.fr/), caviste => 
-- [BeyondTellerand](https://beyondtellerrand.com/) évenement allemand (créativité et tech)
-- [Jonas Rebmann](https://jonasrebmann.de/) designer digital
+- [Carton de Six](https://cartondesix.fr/), caviste => exemple de one-page basique mais correct
+- [BeyondTellerand](https://beyondtellerrand.com/) évenement allemand (créativité et tech) => site classique avec navbar
+- [Jonas Rebmann](https://jonasrebmann.de/) designer digital => 
