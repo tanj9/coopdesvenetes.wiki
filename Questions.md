@@ -13,7 +13,7 @@
 - unsubscribe implique adherents@coopdesvenetes.bzh => cette adresse fonctionne-t-elle?
 - logiciel de gestion de newsletter? sendinblue? brevo (= sendinblue)?
 
-# Hébergement OVH Cloud (265€ TTC/an)
+# hébergement OVH Cloud (265€ TTC/an)
 - 96€ TTC: hébergement pro web cloud pour le site internet https://www.coopdesvenetes.bzh
 - 60€ TTC: nom de domaine coopdesvenetes.bzh
 - 110€ TTC: hébergement VPS - virtual private server + backup automatisé pour Elefan (payé en mensualités de 9€ TTC environ)
