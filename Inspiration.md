@@ -4,7 +4,7 @@
 - [BeyondTellerand](https://beyondtellerrand.com/) évenement allemand (créativité et tech) => site classique avec navbar
 - [Jonas Rebmann](https://jonasrebmann.de/) designer digital => 
 
-# Collections de sites Kirby:
+# collections de sites Kirby:
 - [getkirby](https://getkirby.com/love)
 - [demo getkirby](https://getkirby.com/try) (personnalisation valable pendant une heure)
 - [kirbysites](https://www.kirbysites.com/sort:hearts)
