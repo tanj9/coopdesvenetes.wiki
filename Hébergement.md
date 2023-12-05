@@ -1,3 +1,5 @@
 - [Grifon](https://grifon.fr/)
 - [Faimaison](https://www.faimaison.net/)
 - [Kaz](https://kaz.bzh/)
+- [O2Switch](https://www.o2switch.fr/)
+- [Infomaniak](https://www.infomaniak.com/fr)
