@@ -3,3 +3,7 @@
 - [Carton de Six](https://cartondesix.fr/), caviste => exemple de one-page basique mais correct
 - [BeyondTellerand](https://beyondtellerrand.com/) évenement allemand (créativité et tech) => site classique avec navbar
 - [Jonas Rebmann](https://jonasrebmann.de/) designer digital => 
+
+# Collections de sites Kirby:
+- [getkirby](https://getkirby.com/love)
+- [kirbysites](https://www.kirbysites.com/sort:hearts)
