@@ -6,4 +6,5 @@
 
 # Collections de sites Kirby:
 - [getkirby](https://getkirby.com/love)
+- [demo getkirby](https://getkirby.com/try) (personnalisation valable pendant une heure)
 - [kirbysites](https://www.kirbysites.com/sort:hearts)
