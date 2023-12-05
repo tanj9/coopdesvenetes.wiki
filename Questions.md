@@ -1,0 +1,2 @@
+- membres.coopdesvenetes.bzh => admin? est-ce que c'est bien Sandrine qui est responsable de cette partie?
+- cloud.coopdesvenetes.bzh renvoie vers une instance NextCloud => est-ce qu'on l'utilise?
