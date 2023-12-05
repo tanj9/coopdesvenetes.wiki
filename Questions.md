@@ -1,6 +1,6 @@
 # sites
-- membres.coopdesvenetes.bzh => admin? est-ce que c'est bien Sandrine qui est responsable de cette partie?
-- cloud.coopdesvenetes.bzh renvoie vers une instance NextCloud => est-ce qu'on l'utilise?
+- membres.coopdesvenetes.bzh (IP: 146.59.158.128) => admin? est-ce que c'est bien Sandrine qui est responsable de cette partie?
+- cloud.coopdesvenetes.bzh (IP: 54.36.91.62)renvoie vers une instance NextCloud => est-ce qu'on l'utilise?
 
 # mail
 ![image](https://github.com/Guirec/coopdesvenetes/assets/93684799/564a6d0d-34a7-4cab-adc8-96b373bdb9c5)
